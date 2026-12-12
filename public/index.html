@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LongTail Scout — Solana Token Due-Diligence Agent</title>
+<style>body{font-family:system-ui,sans-serif;background:#0b1020;color:#e8ecf8;margin:0;padding:24px;max-width:1080px;margin:auto}
+h1{font-size:26px} .sub{color:#9aa7c7} .card{background:#141b33;border:1px solid #26325c;border-radius:12px;padding:14px;margin:10px 0}
+.badge{font-weight:700;padding:2px 8px;border-radius:99px;font-size:12px}
+.PASS{background:#0f5132}.WATCH{background:#664d03}.AVOID{background:#842029}
+small{color:#9aa7c7} input,button{padding:10px;border-radius:8px;border:1px solid #26325c;background:#141b33;color:#e8ecf8}
+button{background:#2b4acb;cursor:pointer} .flag{color:#ffb3ba}.reason{color:#a7f3c9} footer{color:#9aa7c7;margin-top:28px;font-size:13px}</style></head>
+<body><h1>🔭 LongTail Scout</h1>
+<p class="sub">AI agent that screens new &amp; trending Solana pools and writes grounded due-diligence memos.
+Every number traces to a CoinGecko API endpoint; scores are our computation, not CoinGecko fields. Not financial advice.</p>
+<p id="ctx">Loading live Solana context…</p>
+<h2>Token memo</h2>
+<input id="addr" size="48" placeholder="Solana token address"> <button onclick="memo()">Write memo</button>
+<pre id="memoOut"></pre>
+<h2>Pool screen <small id="counts"></small></h2><div id="pools">Screening…</div>
+<footer>Data by <a href="https://www.coingecko.com/en/api" style="color:#8ab4ff">CoinGecko API</a> ·
+Endpoints: onchain trending/new pools (Solana), coins/markets, token info &amp; top holders (Analyst key).</footer>
+<script>
+const fmt=n=>n==null?"—":"$"+Math.round(n).toLocaleString();
+fetch("/api/scout").then(r=>r.json()).then(d=>{
+  document.getElementById("ctx").textContent=d.solContext?
+   `SOL ${fmt(d.solContext.priceUsd)} (${d.solContext.change24hPct?.toFixed(2)}% 24h) · screened ${d.counts.screened} pools · ${d.generatedAt}`:"";
+  document.getElementById("counts").textContent=`PASS ${d.counts.pass} · WATCH ${d.counts.watch} · AVOID ${d.counts.avoid}`;
+  document.getElementById("pools").innerHTML=d.pools.map(p=>`<div class="card">
+   <span class="badge ${p.verdict}">${p.verdict} ${p.score}</span> <b>${p.name||"?"}</b>
+   <small>${p.dex||""} · via ${p.source} · pool ${p.pool}</small><br>
+   <small>Liq ${fmt(p.metrics.liquidityUsd)} · Vol24h ${fmt(p.metrics.volume24hUsd)} · FDV ${fmt(p.metrics.fdvUsd)} ·
+   24h ${p.metrics.change24hPct?.toFixed(1)??"—"}% · age ${p.metrics.ageHours??"—"}h</small><br>
+   ${p.reasons.map(r=>`<span class="reason">✓ ${r}</span>`).join("<br>")}
+   ${p.flags.length?"<br>"+p.flags.map(f=>`<span class="flag">⚠ ${f}</span>`).join("<br>"):""}
+  </div>`).join("");
+}).catch(e=>document.getElementById("pools").textContent="Error: "+e);
+async function memo(){const a=document.getElementById("addr").value.trim();
+ document.getElementById("memoOut").textContent="Writing memo…";
+ const r=await fetch("/api/memo?address="+encodeURIComponent(a));
+ document.getElementById("memoOut").textContent=JSON.stringify(await r.json(),null,2);}
+</script></body></html>

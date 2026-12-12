@@ -1,0 +1,35 @@
+{
+  "address": "So11111111111111111111111111111111111111112",
+  "generatedAt": "2026-12-12T03:45:54.200Z",
+  "apiKeyUsed": false,
+  "name": null,
+  "symbol": null,
+  "gtScore": null,
+  "holders": null,
+  "flags": [],
+  "topPools": [],
+  "unavailable": [
+    {
+      "section": "price",
+      "endpoint": "/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112?include_24hr_change=true&include_24hr_vol=true",
+      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "section": "tokenInfo",
+      "endpoint": "/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/info",
+      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "section": "token",
+      "endpoint": "/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112?include=top_pools",
+      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    },
+    {
+      "section": "topHolders",
+      "endpoint": "/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/top_holders",
+      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+    }
+  ],
+  "verdict": "INSUFFICIENT DATA (needs Analyst API key)",
+  "attribution": "Data by CoinGecko API. Verdict is a LongTail Scout computation. Not financial advice."
+}
