@@ -1,20 +1,48 @@
 {
-  "generatedAt": "2026-12-12T03:45:48.964Z",
+  "generatedAt": "2026-12-13T02:15:04.323Z",
   "network": "solana",
-  "apiKeyUsed": false,
+  "apiKeyUsed": true,
   "solContext": {
-    "priceUsd": 57.65,
-    "change24hPct": -0.32976,
-    "marketCapUsd": 34256086427,
-    "volume24hUsd": 3279333494
+    "priceUsd": 57.43,
+    "change24hPct": -0.09775,
+    "marketCapUsd": 34133413055,
+    "volume24hUsd": 1753440211
   },
   "counts": {
     "screened": 40,
-    "pass": 11,
-    "watch": 10,
-    "avoid": 19
+    "pass": 12,
+    "watch": 7,
+    "avoid": 21
   },
   "pools": [
+    {
+      "name": "Punch / SOL",
+      "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
+      "createdAt": "2026-02-05T09:01:05Z",
+      "dex": "pumpswap",
+      "baseToken": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "score": 98,
+      "verdict": "PASS",
+      "reasons": [
+        "+18 deep liquidity $327,371",
+        "+10 healthy turnover 5.68x liquidity/24h",
+        "+6 FDV/liquidity 6.9x",
+        "+8 pool survived 311 days",
+        "+6 two-sided flow 11604 buys / 8765 sells (24h)"
+      ],
+      "flags": [],
+      "metrics": {
+        "liquidityUsd": 327370.6959,
+        "volume24hUsd": 1858592.65925773,
+        "fdvUsd": 2247315.17155886,
+        "change24hPct": -15.205,
+        "buys24h": 11604,
+        "sells24h": 8765,
+        "ageHours": 7457.23,
+        "priceUsd": 0.0022480597298719903
+      },
+      "source": "trending_pools"
+    },
     {
       "name": "PENGUIN / SOL",
       "pool": "DRAf8QxQY86h7yeHdo9GytXAF6GoTTT8oZjknwXV6dCS",
@@ -24,50 +52,22 @@
       "score": 98,
       "verdict": "PASS",
       "reasons": [
-        "+18 deep liquidity $128,035",
-        "+10 healthy turnover 4.27x liquidity/24h",
-        "+6 FDV/liquidity 4.3x",
-        "+8 pool survived 329 days",
-        "+6 two-sided flow 3805 buys / 3167 sells (24h)"
+        "+18 deep liquidity $182,557",
+        "+10 healthy turnover 1.99x liquidity/24h",
+        "+6 FDV/liquidity 6.2x",
+        "+8 pool survived 330 days",
+        "+6 two-sided flow 2221 buys / 2142 sells (24h)"
       ],
       "flags": [],
       "metrics": {
-        "liquidityUsd": 128035.1828,
-        "volume24hUsd": 546594.291602659,
-        "fdvUsd": 548286.065819846,
-        "change24hPct": 124.43,
-        "buys24h": 3805,
-        "sells24h": 3167,
-        "ageHours": 7904.28,
-        "priceUsd": 0.0005483494472319877
-      },
-      "source": "trending_pools"
-    },
-    {
-      "name": "PONKE / SOL",
-      "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
-      "createdAt": "2023-12-24T04:10:28Z",
-      "dex": "raydium",
-      "baseToken": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
-      "score": 98,
-      "verdict": "PASS",
-      "reasons": [
-        "+18 deep liquidity $921,309",
-        "+10 healthy turnover 1.27x liquidity/24h",
-        "+6 FDV/liquidity 9.4x",
-        "+8 pool survived 1084 days",
-        "+6 two-sided flow 6449 buys / 5422 sells (24h)"
-      ],
-      "flags": [],
-      "metrics": {
-        "liquidityUsd": 921308.7535,
-        "volume24hUsd": 1172272.7667182,
-        "fdvUsd": 8615891.4136083,
-        "change24hPct": 40.248,
-        "buys24h": 6449,
-        "sells24h": 5422,
-        "ageHours": 26015.59,
-        "priceUsd": 0.015509269521192335
+        "liquidityUsd": 182556.9954,
+        "volume24hUsd": 363921.677453626,
+        "fdvUsd": 1123399.65830726,
+        "change24hPct": 100.523,
+        "buys24h": 2221,
+        "sells24h": 2142,
+        "ageHours": 7926.76,
+        "priceUsd": 0.001132609568957965
       },
       "source": "trending_pools"
     },
@@ -80,79 +80,106 @@
       "score": 98,
       "verdict": "PASS",
       "reasons": [
-        "+18 deep liquidity $208,841",
-        "+10 healthy turnover 1.50x liquidity/24h",
-        "+6 FDV/liquidity 13.7x",
-        "+8 pool survived 47 days",
-        "+6 two-sided flow 2544 buys / 1705 sells (24h)"
+        "+18 deep liquidity $222,016",
+        "+10 healthy turnover 1.84x liquidity/24h",
+        "+6 FDV/liquidity 14.3x",
+        "+8 pool survived 48 days",
+        "+6 two-sided flow 2878 buys / 2072 sells (24h)"
       ],
       "flags": [],
       "metrics": {
-        "liquidityUsd": 208841.4536,
-        "volume24hUsd": 313418.836558664,
-        "fdvUsd": 2862979.98355948,
-        "change24hPct": 21.905,
-        "buys24h": 2544,
-        "sells24h": 1705,
-        "ageHours": 1139.04,
-        "priceUsd": 0.003043171024099229
+        "liquidityUsd": 222015.9178,
+        "volume24hUsd": 408803.91972772,
+        "fdvUsd": 3176868.58755102,
+        "change24hPct": 11.884,
+        "buys24h": 2878,
+        "sells24h": 2072,
+        "ageHours": 1161.53,
+        "priceUsd": 0.0034006656723484336
       },
       "source": "trending_pools"
     },
     {
-      "name": "Aliens / SOL",
-      "pool": "7nVP4qykvMpEuhobyrzCn1TQiz7K8PMK5UXQeeBrZyh",
-      "createdAt": "2026-02-15T00:08:26Z",
+      "name": "AgenC / SOL",
+      "pool": "BUMh6YebpBvAh4by4oTGJUvzQ9CvH6dqPgrZvXFDMwC1",
+      "createdAt": "2026-05-01T00:05:27Z",
       "dex": "pumpswap",
-      "baseToken": "F5tfztTnE4sYsMhZT5KrFpWvHmYSfJZoRjCuxKPbpump",
-      "score": 90,
+      "baseToken": "5yC9BM8KUsJTPbWPLfA2N8qH1s9V8DQ3Vcw1G6Jdpump",
+      "score": 98,
       "verdict": "PASS",
       "reasons": [
-        "+10 liquidity $56,982",
-        "+10 healthy turnover 1.40x liquidity/24h",
-        "+6 FDV/liquidity 2.6x",
-        "+8 pool survived 300 days",
-        "+6 two-sided flow 890 buys / 745 sells (24h)"
+        "+18 deep liquidity $144,516",
+        "+10 healthy turnover 1.73x liquidity/24h",
+        "+6 FDV/liquidity 10.6x",
+        "+8 pool survived 226 days",
+        "+6 two-sided flow 4509 buys / 2586 sells (24h)"
       ],
       "flags": [],
       "metrics": {
-        "liquidityUsd": 56982.4638,
-        "volume24hUsd": 79554.7725767993,
-        "fdvUsd": 146470.423267528,
-        "change24hPct": 25.786,
-        "buys24h": 890,
-        "sells24h": 745,
-        "ageHours": 7203.62,
-        "priceUsd": 0.00014717693915802248
+        "liquidityUsd": 144515.8133,
+        "volume24hUsd": 249564.393477965,
+        "fdvUsd": 1525805.75509084,
+        "change24hPct": 34.696,
+        "buys24h": 4509,
+        "sells24h": 2586,
+        "ageHours": 5426.16,
+        "priceUsd": 0.0015284780312790507
       },
       "source": "trending_pools"
     },
     {
-      "name": "SI / NVDAx",
-      "pool": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
-      "createdAt": "2026-09-21T15:45:01Z",
+      "name": "PONKE / SOL",
+      "pool": "5uTwG3y3F5cx4YkodgTjWEHDrX5HDKZ5bZZ72x8eQ6zE",
+      "createdAt": "2023-12-24T04:10:28Z",
       "dex": "raydium",
-      "baseToken": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-      "score": 86,
+      "baseToken": "5z3EqYQo9HiCEs3R84RCDMu2n7anpDMxRhdK8PSWmrRC",
+      "score": 98,
       "verdict": "PASS",
       "reasons": [
-        "+18 deep liquidity $468,437",
-        "+10 healthy turnover 0.69x liquidity/24h",
-        "+8 pool survived 82 days",
-        "+6 two-sided flow 596 buys / 711 sells (24h)"
+        "+18 deep liquidity $828,638",
+        "+10 healthy turnover 0.58x liquidity/24h",
+        "+6 FDV/liquidity 8.3x",
+        "+8 pool survived 1085 days",
+        "+6 two-sided flow 3905 buys / 2362 sells (24h)"
       ],
-      "flags": [
-        "-6 FDV/liquidity 33x"
-      ],
+      "flags": [],
       "metrics": {
-        "liquidityUsd": 468436.6101,
-        "volume24hUsd": 324727.156833387,
-        "fdvUsd": 15533848.1687705,
-        "change24hPct": 14.362,
-        "buys24h": 596,
-        "sells24h": 711,
-        "ageHours": 1956.01,
-        "priceUsd": 0.015632272723963357
+        "liquidityUsd": 828638.4293,
+        "volume24hUsd": 484108.294831519,
+        "fdvUsd": 6892235.54743047,
+        "change24hPct": -28.594,
+        "buys24h": 3905,
+        "sells24h": 2362,
+        "ageHours": 26038.08,
+        "priceUsd": 0.012406555934608175
+      },
+      "source": "trending_pools"
+    },
+    {
+      "name": "JOB / SOL",
+      "pool": "HAUVBmNthCFmG9SRXMvZ1GAXNpU955hkPdSAsC2cx4C8",
+      "createdAt": "2026-10-27T19:13:28Z",
+      "dex": "pumpswap",
+      "baseToken": "9Pq7aLAbhDG2tTnS22cm6kuysZVcZpLFE368HWuypump",
+      "score": 98,
+      "verdict": "PASS",
+      "reasons": [
+        "+18 deep liquidity $155,850",
+        "+10 healthy turnover 7.00x liquidity/24h",
+        "+6 FDV/liquidity 11.8x",
+        "+8 pool survived 46 days",
+        "+6 two-sided flow 10429 buys / 7943 sells (24h)"
+      ],
+      "flags": [],
+      "metrics": {
+        "liquidityUsd": 155850.2613,
+        "volume24hUsd": 1091683.22943133,
+        "fdvUsd": 1846822.40370251,
+        "change24hPct": -28.075,
+        "buys24h": 10429,
+        "sells24h": 7943,
+        "ageHours": 1111.03,
+        "priceUsd": 0.0018959519381692878
       },
       "source": "trending_pools"
     },
@@ -165,192 +192,192 @@
       "score": 86,
       "verdict": "PASS",
       "reasons": [
-        "+18 deep liquidity $500,920",
-        "+10 healthy turnover 1.64x liquidity/24h",
-        "+8 pool survived 66 days",
-        "+6 two-sided flow 3889 buys / 3776 sells (24h)"
+        "+18 deep liquidity $504,252",
+        "+10 healthy turnover 0.98x liquidity/24h",
+        "+8 pool survived 67 days",
+        "+6 two-sided flow 2458 buys / 2454 sells (24h)"
       ],
       "flags": [
-        "-6 FDV/liquidity 22x"
+        "-6 FDV/liquidity 23x"
       ],
       "metrics": {
-        "liquidityUsd": 500920.2622,
-        "volume24hUsd": 821725.618411391,
-        "fdvUsd": 11233492.4252354,
-        "change24hPct": 2.464,
-        "buys24h": 3889,
-        "sells24h": 3776,
-        "ageHours": 1586.02,
-        "priceUsd": 0.011872080892211527
+        "liquidityUsd": 504252.0388,
+        "volume24hUsd": 492763.616139274,
+        "fdvUsd": 11401020.3325211,
+        "change24hPct": 4.04,
+        "buys24h": 2458,
+        "sells24h": 2454,
+        "ageHours": 1608.51,
+        "priceUsd": 0.012049132237704312
       },
       "source": "trending_pools"
     },
     {
-      "name": "LDR / SOL",
-      "pool": "BwmG7qfCbcLVMnJ2b2uNeUbYKkmbY4gXazSN4qRwL7LJ",
-      "createdAt": "2026-12-09T05:45:26Z",
+      "name": "DOOD / USDC",
+      "pool": "5KXE8RMF7iW9Ptn665AHfzsMFjYb4LV2Ta8eZEtsTwWC",
+      "createdAt": "2025-05-09T13:00:11Z",
+      "dex": "raydium",
+      "baseToken": "DvjbEsdca43oQcw2h3HW1CT7N3x5vRcr3QrvTUHnXvgV",
+      "score": 86,
+      "verdict": "PASS",
+      "reasons": [
+        "+18 deep liquidity $442,913",
+        "+10 healthy turnover 1.62x liquidity/24h",
+        "+8 pool survived 583 days",
+        "+6 two-sided flow 4153 buys / 5099 sells (24h)"
+      ],
+      "flags": [
+        "-6 FDV/liquidity 25x"
+      ],
+      "metrics": {
+        "liquidityUsd": 442912.8426,
+        "volume24hUsd": 718429.965218605,
+        "fdvUsd": 11081566.1970164,
+        "change24hPct": 6.903,
+        "buys24h": 4153,
+        "sells24h": 5099,
+        "ageHours": 13981.25,
+        "priceUsd": 0.001108199857699823
+      },
+      "source": "trending_pools"
+    },
+    {
+      "name": "LAURA / WBTC",
+      "pool": "8XaK2NrSqHPvKPEAGb8emmzZn9iRQ2QPcxDcqT8picfW",
+      "createdAt": "2026-12-05T18:30:36Z",
       "dex": "pumpswap",
-      "baseToken": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "baseToken": "CEiGQGYpAtgP6X6RSusNg17UBEAYgWBnzsNegLyTETCH",
       "score": 82,
       "verdict": "PASS",
       "reasons": [
-        "+10 liquidity $26,573",
-        "+10 healthy turnover 4.96x liquidity/24h",
-        "+6 FDV/liquidity 5.5x",
-        "+6 two-sided flow 1460 buys / 1382 sells (24h)"
+        "+10 liquidity $82,392",
+        "+10 healthy turnover 3.77x liquidity/24h",
+        "+6 FDV/liquidity 8.4x",
+        "+6 two-sided flow 1826 buys / 1713 sells (24h)"
       ],
       "flags": [],
       "metrics": {
-        "liquidityUsd": 26572.9918,
-        "volume24hUsd": 131717.112723072,
-        "fdvUsd": 146056.197334038,
-        "change24hPct": 33.794,
-        "buys24h": 1460,
-        "sells24h": 1382,
-        "ageHours": 70.01,
-        "priceUsd": 0.00015370762125174032
+        "liquidityUsd": 82392.1576,
+        "volume24hUsd": 310390.418144657,
+        "fdvUsd": 689783.267701004,
+        "change24hPct": 90.497,
+        "buys24h": 1826,
+        "sells24h": 1713,
+        "ageHours": 175.74,
+        "priceUsd": 0.0007864947570601747
       },
       "source": "trending_pools"
     },
     {
-      "name": "CATE / SOL",
-      "pool": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
-      "createdAt": "2026-07-26T16:32:43Z",
+      "name": "TripleT / SOL",
+      "pool": "3KFCgJ5R3zshW8hTDbzjSrrKSRYmKvsMfhc4Vo4iddxD",
+      "createdAt": "2026-02-24T08:43:46Z",
       "dex": "pumpswap",
-      "baseToken": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "baseToken": "J8PSdNP3QewKq2Z1JJJFDMaqF7KcaiJhR7gbr5KZpump",
       "score": 82,
       "verdict": "PASS",
       "reasons": [
-        "+18 deep liquidity $1,234,481",
-        "+6 FDV/liquidity 14.9x",
-        "+8 pool survived 138 days",
-        "+6 two-sided flow 1513 buys / 1569 sells (24h)"
+        "+18 deep liquidity $252,977",
+        "+6 FDV/liquidity 8.1x",
+        "+8 pool survived 292 days",
+        "+6 two-sided flow 513 buys / 405 sells (24h)"
       ],
       "flags": [
-        "-6 low turnover 0.32x liquidity/24h"
+        "-6 low turnover 0.24x liquidity/24h"
       ],
       "metrics": {
-        "liquidityUsd": 1234480.6571,
-        "volume24hUsd": 399692.279756623,
-        "fdvUsd": 18390809.228009,
-        "change24hPct": 4.488,
-        "buys24h": 1513,
-        "sells24h": 1569,
-        "ageHours": 3323.22,
-        "priceUsd": 0.019074858605335403
+        "liquidityUsd": 252977.0785,
+        "volume24hUsd": 60471.0179630964,
+        "fdvUsd": 2038455.20232113,
+        "change24hPct": -2.478,
+        "buys24h": 513,
+        "sells24h": 405,
+        "ageHours": 7001.52,
+        "priceUsd": 0.0020387318794003783
       },
       "source": "trending_pools"
     },
     {
-      "name": "FIONA / SOL",
-      "pool": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-      "createdAt": "2026-11-19T20:53:29Z",
-      "dex": "pumpswap",
-      "baseToken": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-      "score": 82,
+      "name": "SI / NVDAx",
+      "pool": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "createdAt": "2026-09-21T15:45:01Z",
+      "dex": "raydium",
+      "baseToken": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "score": 80,
       "verdict": "PASS",
       "reasons": [
-        "+10 liquidity $53,615",
-        "+10 healthy turnover 3.73x liquidity/24h",
-        "+6 FDV/liquidity 4.3x",
-        "+6 two-sided flow 2283 buys / 2084 sells (24h)"
-      ],
-      "flags": [],
-      "metrics": {
-        "liquidityUsd": 53614.7183,
-        "volume24hUsd": 200024.758200884,
-        "fdvUsd": 230636.139190775,
-        "change24hPct": 21.214,
-        "buys24h": 2283,
-        "sells24h": 2084,
-        "ageHours": 534.87,
-        "priceUsd": 0.00023439332180728845
-      },
-      "source": "trending_pools"
-    },
-    {
-      "name": "ETCHY / SOL",
-      "pool": "3AVWFgZ2urZH62b7Lh7nSGjgymrmdb8N9LELvJ6vDmoN",
-      "createdAt": "2026-11-20T20:35:34Z",
-      "dex": "meteora",
-      "baseToken": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
-      "score": 78,
-      "verdict": "PASS",
-      "reasons": [
-        "+18 deep liquidity $162,980",
-        "+10 healthy turnover 5.03x liquidity/24h",
-        "+6 two-sided flow 2528 buys / 1876 sells (24h)"
+        "+18 deep liquidity $480,049",
+        "+10 healthy turnover 0.61x liquidity/24h",
+        "+8 pool survived 82 days"
       ],
       "flags": [
-        "-6 FDV/liquidity 22x"
+        "-6 FDV/liquidity 34x"
       ],
       "metrics": {
-        "liquidityUsd": 162980.0103,
-        "volume24hUsd": 820509.537081502,
-        "fdvUsd": 3541968.5382807,
-        "change24hPct": -30.374,
-        "buys24h": 2528,
-        "sells24h": 1876,
-        "ageHours": 511.17,
-        "priceUsd": 0.004048307915210455
+        "liquidityUsd": 480049.2485,
+        "volume24hUsd": 291000.430481085,
+        "fdvUsd": 16168078.9039004,
+        "change24hPct": 7.378,
+        "buys24h": 457,
+        "sells24h": 829,
+        "ageHours": 1978.5,
+        "priceUsd": 0.016270971221697468
       },
       "source": "trending_pools"
     },
     {
-      "name": "Punch / SOL",
-      "pool": "A6KHMiFzn9AM7VKBtVP4fZNY9bCo2jP63R9dphaW1vrq",
-      "createdAt": "2026-02-05T09:01:05Z",
+      "name": "CALYPSO / ANT",
+      "pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
+      "createdAt": "2026-12-11T20:10:12Z",
       "dex": "pumpswap",
-      "baseToken": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "baseToken": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
       "score": 72,
       "verdict": "PASS",
       "reasons": [
-        "+18 deep liquidity $371,774",
-        "+6 FDV/liquidity 7.9x",
-        "+8 pool survived 310 days",
-        "+6 two-sided flow 84638 buys / 62927 sells (24h)"
+        "+18 deep liquidity $122,914",
+        "+6 FDV/liquidity 11.0x",
+        "+6 two-sided flow 16814 buys / 15743 sells (24h)"
       ],
       "flags": [
-        "-8 wash-trade-like turnover 39.8x liquidity/24h",
-        "-8 extreme 24h move 531%"
+        "-8 wash-trade-like turnover 22.8x liquidity/24h"
       ],
       "metrics": {
-        "liquidityUsd": 371774.1334,
-        "volume24hUsd": 14795809.712278,
-        "fdvUsd": 2939862.61702635,
-        "change24hPct": 530.524,
-        "buys24h": 84638,
-        "sells24h": 62927,
-        "ageHours": 7434.75,
-        "priceUsd": 0.0029189748204014434
+        "liquidityUsd": 122914.1937,
+        "volume24hUsd": 2796628.96478124,
+        "fdvUsd": 1357577.87245215,
+        "change24hPct": -25.663,
+        "buys24h": 16814,
+        "sells24h": 15743,
+        "ageHours": 30.08,
+        "priceUsd": 0.0013807657771163562
       },
       "source": "trending_pools"
     },
     {
-      "name": "QEPE / WBTC",
-      "pool": "ctAdHpqLb6XFdKMjhKHRnv28uP6pe3f66ABUDv7CKhG",
-      "createdAt": "2026-12-09T23:20:45Z",
+      "name": "TA / SOL",
+      "pool": "45YzTFoNHrkgvg2UDmCGGALhYcarVXutu3C3Y4bwBkWX",
+      "createdAt": "2026-12-11T21:16:45Z",
       "dex": "pumpswap",
-      "baseToken": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "baseToken": "Hmonn6V5txqdG5sgjQs4nWLRFhqT3oySh1iC4j78urPU",
       "score": 64,
       "verdict": "WATCH",
       "reasons": [
-        "+10 liquidity $50,203",
-        "+6 FDV/liquidity 4.3x",
-        "+6 two-sided flow 8692 buys / 5755 sells (24h)"
+        "+10 liquidity $40,251",
+        "+6 FDV/liquidity 6.0x",
+        "+6 two-sided flow 23292 buys / 18897 sells (24h)"
       ],
       "flags": [
-        "-8 wash-trade-like turnover 16.9x liquidity/24h"
+        "-8 wash-trade-like turnover 42.0x liquidity/24h"
       ],
       "metrics": {
-        "liquidityUsd": 50203.3048,
-        "volume24hUsd": 848917.354465826,
-        "fdvUsd": 218225.695690049,
-        "change24hPct": 24.852,
-        "buys24h": 8692,
-        "sells24h": 5755,
-        "ageHours": 52.42,
-        "priceUsd": 0.00022589533004620805
+        "liquidityUsd": 40251.4189,
+        "volume24hUsd": 1691308.09070638,
+        "fdvUsd": 241444.334069112,
+        "change24hPct": -45.948,
+        "buys24h": 23292,
+        "sells24h": 18897,
+        "ageHours": 28.97,
+        "priceUsd": 0.00026382338789994973
       },
       "source": "trending_pools"
     },
@@ -363,224 +390,197 @@
       "score": 64,
       "verdict": "WATCH",
       "reasons": [
-        "+10 liquidity $89,137",
-        "+6 FDV/liquidity 12.5x",
-        "+6 two-sided flow 14519 buys / 13709 sells (24h)"
+        "+10 liquidity $93,594",
+        "+6 FDV/liquidity 12.8x",
+        "+6 two-sided flow 5456 buys / 5580 sells (24h)"
       ],
       "flags": [
-        "-8 wash-trade-like turnover 22.1x liquidity/24h"
+        "-8 wash-trade-like turnover 8.7x liquidity/24h"
       ],
       "metrics": {
-        "liquidityUsd": 89137.1557,
-        "volume24hUsd": 1966446.86141208,
-        "fdvUsd": 1117683.36419414,
-        "change24hPct": -18.37,
-        "buys24h": 14519,
-        "sells24h": 13709,
-        "ageHours": 63.59,
-        "priceUsd": 0.0011536592375692265
+        "liquidityUsd": 93594.2565,
+        "volume24hUsd": 811266.203503394,
+        "fdvUsd": 1195462.3992171,
+        "change24hPct": 10.569,
+        "buys24h": 5456,
+        "sells24h": 5580,
+        "ageHours": 86.08,
+        "priceUsd": 0.0012451228356882462
       },
       "source": "trending_pools"
     },
     {
-      "name": "MOONCAT / WBTC",
-      "pool": "1EZ9JtLTgvYYSqkYsmT2ai5EWrd4Ua7Ea7ADy2nN3PH",
-      "createdAt": "2026-12-11T01:02:09Z",
+      "name": "BEAT / SOL",
+      "pool": "12y22NrWKkEM7evms59xr8VFcBoLu1aqspmtv77DQXv2",
+      "createdAt": "2026-12-12T05:15:17Z",
       "dex": "pumpswap",
-      "baseToken": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
-      "score": 64,
-      "verdict": "WATCH",
-      "reasons": [
-        "+10 liquidity $37,809",
-        "+6 FDV/liquidity 3.8x",
-        "+6 two-sided flow 15986 buys / 12433 sells (24h)"
-      ],
-      "flags": [
-        "-8 wash-trade-like turnover 44.7x liquidity/24h"
-      ],
-      "metrics": {
-        "liquidityUsd": 37809.4642,
-        "volume24hUsd": 1689965.67017638,
-        "fdvUsd": 142083.036227255,
-        "change24hPct": -70.44,
-        "buys24h": 15986,
-        "sells24h": 12433,
-        "ageHours": 26.73,
-        "priceUsd": 0.00014448557045309353
-      },
-      "source": "trending_pools"
-    },
-    {
-      "name": "CALYPSO / ANT",
-      "pool": "5enUU5Q6FZhMa643KRhX2UrXyfs4dtCrvj9S4uSEEGCh",
-      "createdAt": "2026-12-11T20:10:12Z",
-      "dex": "pumpswap",
-      "baseToken": "HSvdX4Z7UfMDcPtVZQtMNSDqchJqs6FAygCXuHCkpump",
+      "baseToken": "3yEaiiDXzAsvSkEpoksMH6UPMhoMym1bwDTfqyd4pump",
       "score": 60,
       "verdict": "WATCH",
       "reasons": [
-        "+18 deep liquidity $130,224",
-        "+6 FDV/liquidity 12.3x",
-        "+6 two-sided flow 53830 buys / 45074 sells (24h)"
+        "+18 deep liquidity $107,161",
+        "+6 FDV/liquidity 12.8x",
+        "+6 two-sided flow 133191 buys / 110570 sells (24h)"
       ],
       "flags": [
-        "-8 wash-trade-like turnover 46.9x liquidity/24h",
-        "-4 pool is 7.6h old",
-        "-8 extreme 24h move 3835%"
+        "-8 wash-trade-like turnover 101.4x liquidity/24h",
+        "-4 pool is 21.0h old",
+        "-8 extreme 24h move 5677%"
       ],
       "metrics": {
-        "liquidityUsd": 130224.1983,
-        "volume24hUsd": 6104054.69292465,
-        "fdvUsd": 1602262.12132638,
-        "change24hPct": 3835.066,
-        "buys24h": 53830,
-        "sells24h": 45074,
-        "ageHours": 7.59,
-        "priceUsd": 0.0016355343095432928
+        "liquidityUsd": 107160.9993,
+        "volume24hUsd": 10870628.55274,
+        "fdvUsd": 1373377.83423346,
+        "change24hPct": 5676.691,
+        "buys24h": 133191,
+        "sells24h": 110570,
+        "ageHours": 21,
+        "priceUsd": 0.0014656746083270549
       },
       "source": "trending_pools"
     },
     {
-      "name": "Punch / SOL",
-      "pool": "AaCGocTxrRjqqRPsncCAYBGZJPS2faqsJzdpDizFufss",
-      "createdAt": "2026-02-19T17:18:55Z",
-      "dex": "meteora",
-      "baseToken": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
-      "score": 60,
-      "verdict": "WATCH",
-      "reasons": [
-        "+10 liquidity $88,388",
-        "+8 pool survived 295 days",
-        "+6 two-sided flow 19295 buys / 16778 sells (24h)"
-      ],
-      "flags": [
-        "-8 wash-trade-like turnover 39.7x liquidity/24h",
-        "-6 FDV/liquidity 33x"
-      ],
-      "metrics": {
-        "liquidityUsd": 88388.2526,
-        "volume24hUsd": 3508640.40623421,
-        "fdvUsd": 2937180.54521338,
-        "change24hPct": 101.23,
-        "buys24h": 19295,
-        "sells24h": 16778,
-        "ageHours": 7090.45,
-        "priceUsd": 0.002931282922601919
-      },
-      "source": "trending_pools"
-    },
-    {
-      "name": "bob / SOL",
-      "pool": "AhmnZve8AngAptHaQUxbxzKh47LnBGrUfY8WZS5MoT1G",
-      "createdAt": "2026-12-10T16:28:18Z",
+      "name": "hacked / SOL",
+      "pool": "BZNokmZvG8N6rA3ja22ZbHYtaU6sJavc6tbVQkhQ4gS8",
+      "createdAt": "2026-11-25T14:04:01Z",
       "dex": "pumpswap",
-      "baseToken": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "baseToken": "FK7bc3fR8UL8uogN2u8J9yEpEbQJKR7yKsp3G8rvpump",
       "score": 56,
       "verdict": "WATCH",
       "reasons": [
-        "+2 thin liquidity $17,121",
-        "+6 FDV/liquidity 3.1x",
-        "+6 two-sided flow 6391 buys / 5469 sells (24h)"
+        "+10 liquidity $46,105",
+        "+6 FDV/liquidity 8.5x",
+        "+6 two-sided flow 4426 buys / 4017 sells (24h)"
       ],
       "flags": [
-        "-8 wash-trade-like turnover 31.3x liquidity/24h"
+        "-8 wash-trade-like turnover 9.2x liquidity/24h",
+        "-8 extreme 24h move 173%"
       ],
       "metrics": {
-        "liquidityUsd": 17121.0607,
-        "volume24hUsd": 535116.32465186,
-        "fdvUsd": 52899.239481162,
-        "change24hPct": -57.29,
-        "buys24h": 6391,
-        "sells24h": 5469,
-        "ageHours": 35.29,
-        "priceUsd": 0.00005469252804205553
+        "liquidityUsd": 46104.817,
+        "volume24hUsd": 424743.107101168,
+        "fdvUsd": 393365.008728824,
+        "change24hPct": 173.498,
+        "buys24h": 4426,
+        "sells24h": 4017,
+        "ageHours": 420.18,
+        "priceUsd": 0.00041706155905844655
       },
       "source": "trending_pools"
     },
     {
-      "name": "CALYPSO / SOL",
-      "pool": "2nrDJeq6uED4sKRr76CNjVLYx5cfLiBF7pwUpLRsg8ny",
-      "createdAt": "2026-12-12T03:44:54Z",
-      "dex": "pumpswap",
-      "baseToken": "Eh4TLLLdHQZGZ3RSVBrw73Ze5rhsNZQD9DNFgJRaivj",
-      "score": 54,
+      "name": "MERKLE / SOL",
+      "pool": "HBrSbaiVC3aMwbMLgz3HgjfmA2oftSoPShweqY1Bfq6M",
+      "createdAt": "2026-12-11T06:08:28Z",
+      "dex": "raydium",
+      "baseToken": "HHUW3cWCeKFRZu754hpiL5K954pFLp3HXrmqhrypiTEB",
+      "score": 56,
       "verdict": "WATCH",
       "reasons": [
-        "+10 liquidity $69,821",
-        "+6 FDV/liquidity 0.6x",
-        "+6 two-sided flow 73 buys / 35 sells (24h)"
+        "+2 thin liquidity $15,556",
+        "+6 FDV/liquidity 3.9x",
+        "+6 two-sided flow 4514 buys / 3682 sells (24h)"
       ],
       "flags": [
-        "-6 low turnover 0.44x liquidity/24h",
+        "-8 wash-trade-like turnover 23.5x liquidity/24h"
+      ],
+      "metrics": {
+        "liquidityUsd": 15556.4626,
+        "volume24hUsd": 365952.948747189,
+        "fdvUsd": 60542.7491836372,
+        "change24hPct": 37.165,
+        "buys24h": 4514,
+        "sells24h": 3682,
+        "ageHours": 44.11,
+        "priceUsd": 0.00006188847066162251
+      },
+      "source": "trending_pools"
+    },
+    {
+      "name": "CUE / SOL",
+      "pool": "GECjiG8YMTqU8RDQzmC9grh3mkTPhcmVHL32o9JesRow",
+      "createdAt": "2026-12-13T02:14:13Z",
+      "dex": "pumpswap",
+      "baseToken": "DKugbtKmZBCUjAgbg4zZDNxPk6jHzzLjnyPUHso2qacj",
+      "score": 56,
+      "verdict": "WATCH",
+      "reasons": [
+        "+2 thin liquidity $16,226",
+        "+10 healthy turnover 1.02x liquidity/24h",
+        "+6 FDV/liquidity 3.0x"
+      ],
+      "flags": [
         "-12 pool is 1 min old — unproven"
       ],
       "metrics": {
-        "liquidityUsd": 69821.453,
-        "volume24hUsd": 30570.1962552771,
-        "fdvUsd": 42191.48686,
-        "change24hPct": 0.982,
-        "buys24h": 73,
-        "sells24h": 35,
-        "ageHours": 0.02,
-        "priceUsd": 0.0000421931959558146
+        "liquidityUsd": 16225.5653,
+        "volume24hUsd": 16560.9740123604,
+        "fdvUsd": 48211.56751,
+        "change24hPct": 23.925,
+        "buys24h": 104,
+        "sells24h": 190,
+        "ageHours": 0.01,
+        "priceUsd": 0.00004566612115613557
       },
       "source": "new_pools"
     },
     {
-      "name": "パンチ / SOL",
-      "pool": "8M5d7mEbAaGd6TZaQU96M15XHqevJAe8iUdHvdqazdjJ",
-      "createdAt": "2026-12-11T08:32:45Z",
+      "name": "ADAM / WBTC",
+      "pool": "AYvh3uiCUGTsrhgzBL6gqCRhbmLCpSqsztyc2qo8Xrhk",
+      "createdAt": "2026-12-12T05:56:05Z",
       "dex": "pumpswap",
-      "baseToken": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+      "baseToken": "97FCbGhuZRr8tkAH1YK5A5rLKJXzniRA6oQWizRrETCH",
       "score": 52,
       "verdict": "WATCH",
       "reasons": [
-        "+2 thin liquidity $15,003",
-        "+6 FDV/liquidity 2.8x",
-        "+6 two-sided flow 31836 buys / 25330 sells (24h)"
+        "+10 liquidity $33,778",
+        "+6 FDV/liquidity 3.8x",
+        "+6 two-sided flow 17680 buys / 14490 sells (24h)"
       ],
       "flags": [
-        "-8 wash-trade-like turnover 170.1x liquidity/24h",
-        "-4 pool is 19.2h old"
+        "-8 wash-trade-like turnover 55.5x liquidity/24h",
+        "-4 pool is 20.3h old",
+        "-8 extreme 24h move 192%"
       ],
       "metrics": {
-        "liquidityUsd": 15003.3565,
-        "volume24hUsd": 2552797.68288868,
-        "fdvUsd": 41281.7008831972,
-        "change24hPct": 76.014,
-        "buys24h": 31836,
-        "sells24h": 25330,
-        "ageHours": 19.22,
-        "priceUsd": 0.00004200114082458004
+        "liquidityUsd": 33777.5478,
+        "volume24hUsd": 1874074.4228812,
+        "fdvUsd": 128953.95559857,
+        "change24hPct": 192.006,
+        "buys24h": 17680,
+        "sells24h": 14490,
+        "ageHours": 20.32,
+        "priceUsd": 0.00013124886008081935
       },
       "source": "trending_pools"
     },
     {
-      "name": "PUNCH / STONK",
-      "pool": "DigUmC14GLt7egv9Tg37qrb4AggPoytumMQd1zNK3PEM",
-      "createdAt": "2026-12-11T09:06:49Z",
-      "dex": "raydium",
-      "baseToken": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
-      "score": 52,
-      "verdict": "WATCH",
+      "name": "FAUCAT / SOL",
+      "pool": "6uqhPBq53KRT2V4BTfTFg39SU8nw26ycEQrv9L7SB1cK",
+      "createdAt": "2026-12-12T16:03:15Z",
+      "dex": "pumpswap",
+      "baseToken": "AUNQGCVWy4kXuaYmrpx9qgNibc3Ze2fS5oPnUTQiDBEo",
+      "score": 44,
+      "verdict": "AVOID",
       "reasons": [
-        "+2 thin liquidity $20,774",
-        "+6 FDV/liquidity 4.3x",
-        "+6 two-sided flow 6726 buys / 5260 sells (24h)"
+        "+2 thin liquidity $20,853",
+        "+6 FDV/liquidity 3.8x",
+        "+6 two-sided flow 45878 buys / 39901 sells (24h)"
       ],
       "flags": [
-        "-8 wash-trade-like turnover 36.9x liquidity/24h",
-        "-4 pool is 18.6h old"
+        "-8 wash-trade-like turnover 104.0x liquidity/24h",
+        "-4 pool is 10.2h old",
+        "-8 extreme 24h move 233%"
       ],
       "metrics": {
-        "liquidityUsd": 20774.4857,
-        "volume24hUsd": 767544.631083673,
-        "fdvUsd": 89320.65475,
-        "change24hPct": 43.419,
-        "buys24h": 6726,
-        "sells24h": 5260,
-        "ageHours": 18.65,
-        "priceUsd": 0.00008932065475145766
+        "liquidityUsd": 20852.7131,
+        "volume24hUsd": 2168394.50818709,
+        "fdvUsd": 79695.8025094465,
+        "change24hPct": 233.196,
+        "buys24h": 45878,
+        "sells24h": 39901,
+        "ageHours": 10.2,
+        "priceUsd": 0.00008086748999883087
       },
       "source": "trending_pools"
     }

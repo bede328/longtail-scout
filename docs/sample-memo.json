@@ -1,35 +1,109 @@
 {
   "address": "So11111111111111111111111111111111111111112",
-  "generatedAt": "2026-12-12T03:45:54.200Z",
-  "apiKeyUsed": false,
-  "name": null,
-  "symbol": null,
-  "gtScore": null,
-  "holders": null,
-  "flags": [],
-  "topPools": [],
-  "unavailable": [
+  "generatedAt": "2026-12-13T02:14:58.893Z",
+  "apiKeyUsed": true,
+  "name": "Wrapped SOL",
+  "symbol": "SOL",
+  "gtScore": 89.6103896103896,
+  "holders": {
+    "count": 3926105,
+    "distribution_percentage": {
+      "top_10": "59.5513",
+      "11_20": "4.6705",
+      "21_40": "3.8521",
+      "rest": "31.9261"
+    },
+    "last_updated": "2026-12-13T02:01:22Z"
+  },
+  "flags": [
+    "mint authority still live: no",
+    "freeze authority still live: no"
+  ],
+  "topPools": [
     {
-      "section": "price",
-      "endpoint": "/onchain/simple/networks/solana/token_price/So11111111111111111111111111111111111111112?include_24hr_change=true&include_24hr_vol=true",
-      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+      "name": "MONERO / SOL",
+      "pool": "7Bqxw8DRkHJc1iGcxbXJFqH9NPtJABetRSFQJsPEYaJp",
+      "createdAt": "2026-12-09T17:56:09Z",
+      "dex": "raydium-clmm",
+      "baseToken": "AXyGp7yPYbgrngARnKTp9rapzxLJgDRMbKrfo1wXkGJE",
+      "score": 68,
+      "verdict": "PASS",
+      "reasons": [
+        "+18 deep liquidity $1,681,203,523",
+        "+6 FDV/liquidity 0.5x"
+      ],
+      "flags": [
+        "-6 low turnover 0.00x liquidity/24h"
+      ],
+      "metrics": {
+        "liquidityUsd": 1681203522.8185,
+        "volume24hUsd": 5174564.8221014,
+        "fdvUsd": 808991518.585927,
+        "change24hPct": -0.22,
+        "buys24h": 83,
+        "sells24h": 157,
+        "ageHours": 80.31,
+        "priceUsd": 259.60802334472874
+      },
+      "source": "token top_pools"
     },
     {
-      "section": "tokenInfo",
-      "endpoint": "/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/info",
-      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+      "name": "MONERO / SOL",
+      "pool": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
+      "createdAt": "2026-12-05T21:51:01Z",
+      "dex": "raydium-clmm",
+      "baseToken": "2HeAfXbSTiEhbW4ENtScdwYonXzf1CMt3NJQv4ZVtUg7",
+      "score": 68,
+      "verdict": "PASS",
+      "reasons": [
+        "+18 deep liquidity $1,827,875,931",
+        "+6 FDV/liquidity 0.4x"
+      ],
+      "flags": [
+        "-6 low turnover 0.00x liquidity/24h"
+      ],
+      "metrics": {
+        "liquidityUsd": 1827875931.2106,
+        "volume24hUsd": 4301180.02776847,
+        "fdvUsd": 808049990.857531,
+        "change24hPct": -0.37,
+        "buys24h": 90,
+        "sells24h": 198,
+        "ageHours": 172.4,
+        "priceUsd": 281.9731607398842
+      },
+      "source": "token top_pools"
     },
     {
-      "section": "token",
-      "endpoint": "/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112?include=top_pools",
-      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
-    },
-    {
-      "section": "topHolders",
-      "endpoint": "/onchain/networks/solana/tokens/So11111111111111111111111111111111111111112/top_holders",
-      "error": "Requests without API key are not allowed for this endpoint. Sign up for an API plan at: https://www.coingecko.com/en/api/pricing."
+      "name": "MONERO / SOL",
+      "pool": "E7g5wowF7tcqNgsdtBkrYxaR4vCKL1WpqUYtkskPRGya",
+      "createdAt": "2026-12-08T07:21:22Z",
+      "dex": "raydium-clmm",
+      "baseToken": "5rMsN4ndKBjfpid5cd3K5UMZWPNFq8wYras5bKua51Yk",
+      "score": 58,
+      "verdict": "WATCH",
+      "reasons": [
+        "+18 deep liquidity $908,272,553",
+        "+6 FDV/liquidity 0.9x"
+      ],
+      "flags": [
+        "-6 low turnover 0.00x liquidity/24h",
+        "-10 sell-dominated flow 86/387 (24h)"
+      ],
+      "metrics": {
+        "liquidityUsd": 908272553.289,
+        "volume24hUsd": 4091046.70144983,
+        "fdvUsd": 807966695.151507,
+        "change24hPct": -0.35,
+        "buys24h": 86,
+        "sells24h": 387,
+        "ageHours": 114.89,
+        "priceUsd": 258.9700375535468
+      },
+      "source": "token top_pools"
     }
   ],
-  "verdict": "INSUFFICIENT DATA (needs Analyst API key)",
+  "unavailable": [],
+  "verdict": "WATCH — authority/score flags",
   "attribution": "Data by CoinGecko API. Verdict is a LongTail Scout computation. Not financial advice."
 }

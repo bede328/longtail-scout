@@ -57,6 +57,6 @@ exists because of Solana's long tail of new tokens.
 ## Sample output
 
 Real captured output: [`docs/sample-scout.json`](docs/sample-scout.json) (40 pools screened live),
-[`docs/sample-memo.json`](docs/sample-memo.json) (memo without key → honest "insufficient data").
+[`docs/sample-memo.json`](docs/sample-memo.json) (live memo with Analyst key: Wrapped SOL, GT Score 89.6, 3.93M holders).
 
 Not financial advice.
